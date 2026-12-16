@@ -1,3 +1,7 @@
+> **Using WSO2 Identity Server 5.11.0?** This README is for the IS 7.x connector. For the IS 5.11.0 connector
+> (v2.5.x, `org.wso2.carbon.identity.dpop-2.5.x.jar`), follow the
+> [IS 5.11.0 DPoP README](https://github.com/wso2-extensions/identity-oauth-addons/blob/master/component/org.wso2.carbon.identity.dpop/README.md).
+
 In traditional OAuth 2.0 flows, presenting a valid Bearer token is sufficient to gain access to a protected resource. 
 However, this approach has a significant drawback: if a Bearer token falls into the hands of an unauthorized actor, 
 they can impersonate the user and gain unauthorized access to protected resources. The resource server, lacking a way 
